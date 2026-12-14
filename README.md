@@ -1,2 +1,3 @@
-# klencod-java-harbi_tv_android_project-v3
-Project created by KLENCOD IDE
+# Harbi TV Android Project (v3)
+
+تم تحديث إعدادات Gradle لتعريف إضافة `com.android.application` وإصدار Android Gradle Plugin في `settings.gradle` و `build.gradle` الجذري مع مستودعات `google()` و `mavenCentral()` و `gradlePluginPortal()`.
